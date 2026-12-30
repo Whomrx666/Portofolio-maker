@@ -1,5 +1,5 @@
 # Portofolio maker v3.3
-![portfolio builder preview](portofolio.jpg)
+![portfolio builder preview](Portofolio-maker.jpg)
 
 <p align="center">
   <strong>Cyberpunk Edition – Interactive HTML Portfolio Generator & Server</strong><br>
