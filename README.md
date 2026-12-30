@@ -131,7 +131,7 @@ This tool is intended for **personal and educational portfolio creation purposes
 [![Market](https://img.shields.io/badge/MARKET-VISIT-red?style=for-the-badge&logo=shopify)](https://whomrx-market.pages.dev)
 
 **If you want to donate, click on the button**<br>
-<a href="https://saweria.co/whomrx"><img title="Donate" src="https://img.shields.io/badge/Donate-Portfolio%20Builder-yellow?style=for-the-badge&logo=github"></a>
+<a href="https://saweria.co/whomrx"><img title="Donate" src="https://img.shields.io/badge/Donate-Portfolio%20maker-yellow?style=for-the-badge&logo=github"></a>
 
 ---
 
